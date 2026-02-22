@@ -22,8 +22,7 @@ cd Python-for-Biologists
 Install required packages (if a requirements.txt is provided):
 
 bash
-Copy
-Edit
+
 pip install -r requirements.txt
 Usage
 Explore the scripts and notebooks provided in the repository. Each folder contains a README or documentation explaining the contents.
